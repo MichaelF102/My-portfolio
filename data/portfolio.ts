@@ -444,14 +444,94 @@ export const Project: ProjectItem[] = [
   },
   {
     id: 27,
-    name: "Stock Market Analysis and Prediction using ML and Dl",
+    name: "Stock Market Analysis and Prediction using ML and DL",
     description:
       "Stock Price Prediction using ML and DL Algorithms and comparing their performance",
     tags: ["Python", "Machine Learning", "Deep Learning", "streamlit"],
     demo: "https://stockpredictionmldl.streamlit.app/",
     github: "https://github.com/MichaelF102/Stock_Market_Analysis_And_Prediction",
   },
-
+  {
+    id: 28,
+    name: "StatArb Lab — Statistical Arbitrage & Pairs Trading Terminal",
+    description:
+      "A terminal for statistical arbitrage and pairs trading research",
+    tags: ["Python", "Machine Learning", "Deep Learning", "streamlit"],
+    demo: "https://statisticalarbitragecointegrationpairs.streamlit.app/",
+    github: "https://github.com/MichaelF102/StatisticalArbitrage_CointegrationPairs",
+  },
+  {
+    id: 29,
+    name: "Real-Time Fraud Detection Pipeline",
+    description:
+      "A production-grade, end-to-end real-time financial fraud detection pipeline ",
+    tags: ["Apache Kafka", "Apache Spark", "PostgreSQL", "streamlit"],
+    demo: "https://github.com/MichaelF102/Fraud_Detection_Spark-Kafka",
+    github: "https://github.com/MichaelF102/Fraud_Detection_Spark-Kafka",
+  },
+  {
+    id: 30,
+    name: "Real-Time E-Commerce Streaming Analytics",
+    description:
+      "A scalable, fault-tolerant data pipeline that processes and analyzes e-commerce events (product views, cart adds, purchases) in real-time using Apache Kafka, Apache Flink, and PostgreSQL.",
+    tags: ["Apache Kafka", "Apache Spark", "PostgreSQL", "docker"],
+    demo: "https://github.com/MichaelF102/DE-Ecommerce_Streaming",
+    github: "https://github.com/MichaelF102/DE-Ecommerce_Streaming",
+  },
+  {
+    id: 31,
+    name: "PDF Question Answer Agent",
+    description:
+      "An enterprise-grade document intelligence assistant built with Agentic Retrieval-Augmented Generation",
+    tags: ["Python", "RAG", "FastAPI", "Langchain"],
+    demo: "https://github.com/MichaelF102/PDF-QuestionAnswer-Agent",
+    github: "https://github.com/MichaelF102/PDF-QuestionAnswer-Agent",
+  },
+  {
+    id: 32,
+    name: "CelestiusAI",
+    description:
+      "CelestiusAI is an AI-assisted analytics and machine-learning workspace that takes you from a raw file to validated insights, tested models, and a deployed prediction service, with the Python for every step. ",
+    tags: ["Python", "RAG", "FastAPI", "Langchain"],
+    demo: "https://celestiusai.streamlit.app/",
+    github: "https://github.com/MichaelF102/CelestiusAI",
+  },
+  {
+    id: 33,
+    name: "Quant Terminal",
+    description:
+      "A powerful, modular quantitative finance platform that combines AI-driven portfolio optimization, real-time market analytics, and automated trading strategies.",
+    tags: ["Python", "Machine Learning", "Deep Learning", "streamlit"],
+    demo: "https://quantterminal.streamlit.app/",
+    github: "https://github.com/MichaelF102/Quant_Terminal",
+  },
+  {
+    id: 34,
+    name: "ZirconusAI",
+    description:
+      "An autonomous research agent that plans, searches, verifies and writes cited reports.",
+    tags: ["Python", "Agentic AI", "RAG", "FastAPI", "Streamlit"],
+    demo: "https://github.com/MichaelF102/ZirconusAI",
+    github: "https://github.com/MichaelF102/ZirconusAI",
+  },
+  {
+    id: 35,
+    name: "Quant Synthica",
+    description:
+      "Stock Market Analysis Portal",
+    tags: ["Python", "RAG", "Fast API", "streamlit"],
+    demo: "https://quant-synthica.vercel.app/",
+    github: "https://quantsynthicalab.vercel.app/",
+  },
+  {
+    id: 36,
+    name: "QuantSynthica Labs",
+    description:
+      "Quantitative Research Web Based Application",
+    tags: ["Python", "RAG", "Fast API", "NextJS"],
+    demo: "https://quantsynthicalab.vercel.app/",
+    github: "https://quantsynthicalab.vercel.app/",
+  },
 ];
 
 const categoryMapping: Record<number, string> = {
@@ -482,6 +562,15 @@ const categoryMapping: Record<number, string> = {
   25: "Quant Finance",
   26: "Data Engineering",
   27: "Quant Finance",
+  28: "Quant Finance",
+  29: "Data Engineering",
+  30: "Data Engineering",
+  31: "Data Science",
+  32: "Data Science",
+  33: "Quant Finance",
+  34: "Data Science",
+  35: "Quant Finance",
+  36: "Quant Finance",
 };
 
 const colorPalette = ["#FFE135", "#4ECDC4", "#FF6B9D", "#95E06C", "#C77DFF", "#FF6B35"];
