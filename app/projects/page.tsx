@@ -15,6 +15,7 @@ const CATEGORIES = [
   'Data Analytics',
   'Data Engineering',
   'Quant Finance',
+  'Agentic AI',
 ];
 
 export default function ProjectsPage() {
@@ -197,6 +198,7 @@ export default function ProjectsPage() {
                           {project.category === 'Data Science' && '🧠'}
                           {project.category === 'Data Analytics' && '📊'}
                           {project.category === 'Data Engineering' && '⚙️'}
+                          {project.category === 'Agentic AI' && '🤖'}
                         </div>
                       </>
                     )}

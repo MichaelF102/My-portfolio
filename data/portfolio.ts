@@ -565,10 +565,10 @@ const categoryMapping: Record<number, string> = {
   28: "Quant Finance",
   29: "Data Engineering",
   30: "Data Engineering",
-  31: "Data Science",
-  32: "Data Science",
+  31: "Agentic AI",
+  32: "Agentic AI",
   33: "Quant Finance",
-  34: "Data Science",
+  34: "Agentic AI",
   35: "Quant Finance",
   36: "Quant Finance",
 };
