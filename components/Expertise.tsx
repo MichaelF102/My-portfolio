@@ -29,6 +29,17 @@ const SKILL_EMOJIS: Record<string, string> = {
   Matplotlib: '📊',
   Plotly: '📈',
   Seaborn: '🎨',
+  // Agentic AI
+  'Large Language Models (LLMs)': '💬',
+  'AI Agents': '🤖',
+  LangChain: '🦜',
+  RAG: '📚',
+  'Vector Databases': '🧭',
+  Embeddings: '🧬',
+  'Prompt Engineering': '✍️',
+  'Tool Calling': '🧰',
+  'Model Context Protocol (MCP)': '🔌',
+  FastAPI: '⚡',
   // Data Engineering
   'Apache Spark': '⚡',
   'Apache Hadoop': '🐘',
@@ -91,6 +102,7 @@ const SKILL_EMOJIS: Record<string, string> = {
 const CATEGORY_EMOJIS: Record<string, string> = {
   'Programming Languages': '💻',
   'Data Science': '🧠',
+  'Agentic AI': '🤖',
   'Data Engineering': '⚙️',
   'Quantitative Finance': '📈',
   'Data Analytics': '📊',
@@ -101,6 +113,7 @@ const CATEGORY_EMOJIS: Record<string, string> = {
 const CATEGORY_COLORS: Record<string, string> = {
   'Programming Languages': '#FFE135',
   'Data Science': '#FF6B9D',
+  'Agentic AI': '#FFB347',
   'Data Engineering': '#4ECDC4',
   'Quantitative Finance': '#FF6B35',
   'Data Analytics': '#95E06C',
@@ -111,6 +124,7 @@ const CATEGORY_COLORS: Record<string, string> = {
 const TABS = [
   'All',
   'Data Science',
+  'Agentic AI',
   'Data Engineering',
   'Quantitative Finance',
   'Data Analytics',

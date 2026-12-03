@@ -636,6 +636,22 @@ export const skills: SkillCategory[] = [
   },
 
   {
+    title: "Agentic AI",
+    skills: [
+      "Large Language Models (LLMs)",
+      "AI Agents",
+      "LangChain",
+      "RAG",
+      "Vector Databases",
+      "Embeddings",
+      "Prompt Engineering",
+      "Tool Calling",
+      "Model Context Protocol (MCP)",
+      "FastAPI"
+    ]
+  },
+
+  {
     title: "Data Engineering",
     skills: [
       "Apache Spark",
